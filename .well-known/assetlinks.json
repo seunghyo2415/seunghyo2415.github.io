@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.seunghyo2415.harudiary",
+      "sha256_cert_fingerprints": ["AF:48:AC:73:18:AA:85:5F:16:B0:9C:C0:51:8B:2F:8A:11:8C:86:56:5A:86:F6:2E:0E:21:54:EB:67:3D:19:C5"]
+    }
+  }
+]
